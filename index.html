@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- jQuery CDN -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+
+<h2 id="title">Student Registration Form</h2>
+
+<br><br>
+
+<form id="regForm">
+
+<label>Username</label>
+<input type="text" id="username">
+<span id="userError"></span>
+
+<label>Email</label>
+<input type="text" id="email">
+<span id="emailError"></span>
+
+<label>Phone Number</label>
+<input type="text" id="phone">
+<span id="phoneError"></span>
+
+<label>Password</label>
+<input type="password" id="password">
+
+<label>Confirm Password</label>
+<input type="password" id="confirmPassword">
+<span id="passError"></span>
+
+<br><br>
+
+<button type="button" id="submitBtn">Submit</button>
+<button type="button" onclick="changeImage()">Change Image</button>
+
+</form>
+
+<br>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
